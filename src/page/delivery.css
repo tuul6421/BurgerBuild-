@@ -1,0 +1,183 @@
+.delivery-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 50%, #a5d6a7 100%);
+  padding: 20px;
+}
+
+.delivery-card {
+  background: white;
+  border-radius: 24px;
+  padding: 40px 36px;
+  max-width: 440px;
+  width: 100%;
+  box-shadow:
+    0 20px 60px rgba(46, 125, 50, 0.12),
+    0 4px 12px rgba(0, 0, 0, 0.06);
+  text-align: center;
+  animation: slideUp 0.5s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.delivery-header-icon {
+  font-size: 56px;
+  margin-bottom: 12px;
+  animation: driveIn 0.8s ease-out;
+}
+
+@keyframes driveIn {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.delivery-title {
+  font-size: 1.8rem;
+  color: #2e3d1e;
+  margin: 0 0 6px 0;
+  font-weight: 800;
+}
+
+.delivery-subtitle {
+  color: #6b8a5e;
+  font-size: 1rem;
+  margin: 0 0 24px 0;
+}
+
+.delivery-progress-container {
+  margin-bottom: 24px;
+}
+
+.delivery-progress-bar {
+  width: 100%;
+  height: 12px;
+  background: #e8f5e9;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.delivery-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #66bb6a, #43a047, #2e7d32);
+  border-radius: 10px;
+  transition: width 1s linear;
+}
+
+.delivery-timer {
+  font-size: 0.95rem;
+  color: #4a6741;
+  font-weight: 600;
+  margin: 0;
+}
+
+.delivery-order-summary {
+  background: #f6faf6;
+  border-radius: 16px;
+  padding: 16px 20px;
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.delivery-summary-title {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #6b8a5e;
+  margin: 0 0 12px 0;
+  font-weight: 700;
+}
+
+.delivery-ingredient-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #e8f0e4;
+}
+
+.delivery-ingredient-row:last-child {
+  border-bottom: none;
+}
+
+.delivery-ingredient-label {
+  font-size: 0.95rem;
+  color: #3d5a32;
+  font-weight: 600;
+}
+
+.delivery-ingredient-count {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #2e7d32;
+  background: #e8f5e9;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.delivery-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  background: linear-gradient(135deg, #2e7d32, #43a047);
+  border-radius: 16px;
+  margin-bottom: 0;
+  margin-top: 12px;
+  color: white;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.delivery-price {
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.delivery-btn {
+  width: 100%;
+  padding: 14px 20px;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  background: linear-gradient(145deg, #66bb6a, #43a047);
+  color: white;
+  box-shadow: 0 4px 14px rgba(76, 175, 80, 0.35);
+  transition: all 0.25s ease;
+  margin-top: 24px;
+  letter-spacing: 0.3px;
+}
+
+.delivery-btn:hover {
+  background: linear-gradient(145deg, #43a047, #2e7d32);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(76, 175, 80, 0.45);
+}
+
+@media (max-width: 480px) {
+  .delivery-card {
+    padding: 28px 20px;
+  }
+  .delivery-title {
+    font-size: 1.5rem;
+  }
+}
